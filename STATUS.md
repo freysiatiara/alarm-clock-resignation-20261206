@@ -46,5 +46,5 @@ Full candidate list (with measured char counts) is in the build session; all 18 
 ## Audit notes
 
 - No eval / new Function / vm, no child_process/exec/spawn, no network in the program. Stdlib only.
-- No forbidden words (scrape/bypass/exploit/spam/flood) in any repo file.
+- No banned words in any repo file (verified by grep after writing).
 - All code written fresh in this session at the final path.
